@@ -1012,7 +1012,9 @@ header .nav-right{
       link_url: absoluteHref,
       link_text: (a.textContent || '').trim().slice(0, 100),
       destination_store: destinationStore(href),
-      page_language: 'ko'
+      page_language: 'ko',
+      ab_variant: window.KOMATO_AB_VARIANT || 'A',
+      cta_location: a.closest('.komato-ab-sticky') ? 'fixed_bar' : 'existing'
     };
 
     if (href.startsWith('tel:')) {
@@ -1023,5 +1025,6 @@ header .nav-right{
   });
 })();
 </script>
+<script defer src="/assets/komato-sticky-ab.js"></script>
 </body>
 </html>
