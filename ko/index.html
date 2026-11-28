@@ -3305,7 +3305,9 @@ main .btn,.mid-reservation-btn,.shop-info-actions a,.mobile-sticky a{ text-align
       page_language: 'ko',
       store_name: destinationStore(href),
       reservation_provider: 'tabelog',
-      booking_route: 'direct'
+      booking_route: 'direct',
+      ab_variant: window.KOMATO_AB_VARIANT || 'A',
+      cta_location: a.closest('.komato-ab-sticky') ? 'fixed_bar' : 'existing'
     };
 
     if (href.startsWith('tel:')) {
@@ -3379,5 +3381,6 @@ main .btn,.mid-reservation-btn,.shop-info-actions a,.mobile-sticky a{ text-align
   });
 })();
 </script>
+<script defer src="/assets/komato-sticky-ab.js"></script>
 </body>
 </html>
