@@ -3291,6 +3291,36 @@ main .btn,.mid-reservation-btn,.shop-info-actions a,.mobile-sticky a{ text-align
         y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "zloh6lufzr");
 </script>
+<style>
+/* komato fix 2026-12-01: drink promo gallery photos in one neat row on desktop */
+@media (min-width: 1001px){
+  .drink-monja-gallery{
+    display:grid !important;
+    grid-template-columns:repeat(3,minmax(0,1fr)) !important;
+    grid-template-rows:1fr !important;
+    gap:14px !important;
+    align-items:stretch !important;
+  }
+  .drink-monja-gallery .gallery-shot{
+    grid-row:1 !important;
+    margin:0 !important;
+    float:none !important;
+    top:auto !important;
+    left:auto !important;
+    transform:none !important;
+  }
+  .drink-monja-gallery .gallery-shot:nth-child(1){grid-column:1 !important;}
+  .drink-monja-gallery .gallery-shot:nth-child(2){grid-column:2 !important;}
+  .drink-monja-gallery .gallery-shot:nth-child(3){grid-column:3 !important;}
+  .drink-monja-gallery .gallery-shot img{
+    width:100% !important;
+    height:100% !important;
+    aspect-ratio:1.16/1 !important;
+    object-fit:cover !important;
+    display:block !important;
+  }
+}
+</style>
 </head>
 <body data-page-align="center">
 <header>
