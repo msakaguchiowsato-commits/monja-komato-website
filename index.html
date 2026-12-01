@@ -3348,6 +3348,29 @@ main .btn,.mid-reservation-btn,.shop-info-actions a,.mobile-sticky a{ text-align
   }
 }
 </style>
+<style>
+/* komato hero center-screen fix 2026-12-01: headline centered on screen, same height */
+@media (min-width: 901px){
+  .hero-product{overflow:visible !important;}
+  .hero-product-caption{
+    left:50% !important;
+    right:auto !important;
+    bottom:26px !important;
+    width:max-content !important;
+    max-width:96vw !important;
+    padding:34px 0 48px !important;
+    transform:translateX(calc(-50% - 22vw)) !important;
+    text-align:center !important;
+    pointer-events:none !important;
+  }
+  .hero-product-caption .hero-headline-graphic{
+    width:50vw !important;
+    max-width:1000px !important;
+    height:auto !important;
+    margin:0 auto !important;
+  }
+}
+</style>
 </head>
 <body data-page-align="center">
 <header>
