@@ -3267,7 +3267,21 @@ main .btn,.mid-reservation-btn,.shop-info-actions a,.mobile-sticky a{ text-align
         padding-top:0 !important;
       }
   }
-</style></head>
+</style><style>
+/* komato hero slab fix 2026-12-01: remove product white bg so headline box margins are even */
+/* komato hero KO balance fix 2026-12-01: same padding balance as JP */
+@media (min-width: 901px){
+  .hero-product{
+    background:transparent !important;
+  }
+  .hero-product-caption{
+    left:calc(-21.6vw - 55px) !important;
+    padding-left:55px !important;
+    padding-right:55px !important;
+  }
+}
+</style>
+</head>
 <body data-page-align="center">
 <header>
 <div class="wrap nav">
