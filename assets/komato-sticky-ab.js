@@ -58,7 +58,9 @@
   const displayName = id => STORES[id][lang];
   const urlFor = (id, action) => action === 'phone'
     ? `tel:${STORES[id].phone}`
-    : `https://yoyaku.tabelog.com/yoyaku/net_booking_form/index?rcd=${STORES[id].rcd}`;
+        : ko
+    ? (storeId ? '#ko-reserve' : `/ko/stores/${id}/#ko-reserve`)
+    : `https://yoyaku-tabelog.com/yoyaku/net_booking_form/index?rcd=${STORES[id].rcd}`;
   const makeAnchor = (id, action, smallOverride) => {
     const a = document.createElement('a');
     a.className = `komato-ab-action komato-ab-${action}`;
