@@ -215,7 +215,7 @@ html[lang="ko"] header .logo img{
     const params = {
       link_url: absoluteHref,
       link_text: (a.textContent || '').trim().slice(0, 100),
-      destination_store: destinationStore(href)
+      destination_store: destinationStore(href), page_language: 'ja',store_name: destinationStore(href), reservation_provider: 'tabelog', booking_route: 'direct', ab_variant: window.KOMATO_AB_VARIANT || 'A', cta_location: a.closest('.komato-ab-sticky') ? 'fixed_bar' : 'existing'
     };
 
     if (href.startsWith('tel:')) {
