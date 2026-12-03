@@ -90,7 +90,6 @@
     const a = e.target.closest('a');
     if (!a || typeof gtag !== 'function') return;
 
-  try {
     const href = a.getAttribute('href') || '';
     const absoluteHref = a.href || href;
     const params = {
