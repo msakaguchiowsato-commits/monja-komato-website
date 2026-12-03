@@ -82,6 +82,10 @@
     return '';
   };
 
+  try {
+      const q = new URLSearchParams(location.search);
+      if (q.get('utm_source')) sessionStorage.setItem('komato_traffic_source', q.get('utm_source'));
+  } catch (e) {}
   document.addEventListener('click', (e) => {
     const a = e.target.closest('a');
     if (!a || typeof gtag !== 'function') return;
@@ -95,7 +99,8 @@
       page_language: 'ja',store_name: destinationStore(href), reservation_provider: 'tabelog',
       booking_route: 'direct',
       ab_variant: window.KOMATO_AB_VARIANT || 'A',
-      cta_location: a.closest('.komato-ab-sticky') ? 'fixed_bar' : 'existing'
+      cta_location: a.closest('.komato-ab-sticky') ? 'fixed_bar' : 'existing',
+      traffic_source: (function () { try { return sessionStorage.getItem('komato_traffic_source') || ''; } catch (e) { return ''; } })()
     };
 
     if (href.startsWith('tel:')) {
