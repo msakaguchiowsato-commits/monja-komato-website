@@ -66,7 +66,6 @@
   footer{padding:20px 0 34px}
 }
 /* === store names never wrap across store pages === */
-.hero h1,
 .breadcrumb [aria-current="page"],
 .store-links a{
   white-space:nowrap;
