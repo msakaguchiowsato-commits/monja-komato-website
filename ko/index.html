@@ -3289,6 +3289,7 @@ main .btn,.mid-reservation-btn,.shop-info-actions a,.mobile-sticky a{ text-align
   }
 }
 </style>
+<link rel="stylesheet" href="/assets/komato-bar.css">
 </head>
 <body data-page-align="center">
 <header>
@@ -3401,7 +3402,7 @@ main .btn,.mid-reservation-btn,.shop-info-actions a,.mobile-sticky a{ text-align
 <div><div class="footer-title">INFORMATION</div><div class="footer-links"><a href="news-release.html">뉴스</a><a href="company.html">회사 소개</a><a href="privacy.html">개인정보처리방침</a></div></div>
 </div>
 </footer>
-<div class="mobile-sticky"><a href="menu.html#monja-menu">몬자 29종 전체 메뉴</a><a href="#shop-information">매장을 선택해 예약</a></div>
+
 <script>
 /* close-mobile-menu-on-scroll */
 (() => {
@@ -3517,6 +3518,32 @@ main .btn,.mid-reservation-btn,.shop-info-actions a,.mobile-sticky a{ text-align
   });
 })();
 </script>
-<script defer src="/assets/komato-sticky-ab.js"></script>
+
+<nav class="kb-bar" aria-label="전화・WEB 예약">
+  <div class="kb-row">
+    <details class="kb-details">
+      <summary class="kb-action kb-phone"><span>전화하기</span><small>매장 선택</small></summary>
+      <div class="kb-panel">
+        <div class="kb-panel-head"><span>전화할 매장을 선택하세요</span></div>
+        <div class="kb-choices">
+          <a class="kb-choice" href="tel:0364522345"><strong>중메구로</strong><small>중메구로역 도보 2분</small></a>
+          <a class="kb-choice" href="tel:0362773390"><strong>히가시고탄다</strong><small>고탄다역 도보 2분</small></a>
+          <a class="kb-choice" href="tel:0364173302"><strong>니시고탄다</strong><small>고탄다역 도보 5분</small></a>
+        </div>
+      </div>
+    </details>
+    <details class="kb-details">
+      <summary class="kb-action kb-book"><span>WEB 예약</span><small>매장 선택</small></summary>
+      <div class="kb-panel">
+        <div class="kb-panel-head"><span>예약할 매장을 선택하세요</span></div>
+        <div class="kb-choices">
+          <a class="kb-choice" href="/ko/stores/nakameguro/#ko-reserve" target="_blank" rel="noopener"><strong>중메구로</strong><small>중메구로역 도보 2분</small></a>
+          <a class="kb-choice" href="/ko/stores/higashi-gotanda/#ko-reserve" target="_blank" rel="noopener"><strong>히가시고탄다</strong><small>고탄다역 도보 2분</small></a>
+          <a class="kb-choice" href="/ko/stores/nishi-gotanda/#ko-reserve" target="_blank" rel="noopener"><strong>니시고탄다</strong><small>고탄다역 도보 5분</small></a>
+        </div>
+      </div>
+    </details>
+  </div>
+</nav>
 </body>
 </html>
