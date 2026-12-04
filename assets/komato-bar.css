@@ -149,3 +149,22 @@
     display: none;
   }
 }
+
+/* ページ内の予約CTAが見えている間は下部バーを隠す（assets/komato-bar.js が .kb-hidden を付け外し） */
+.kb-bar {
+  transition: transform .25s ease, opacity .25s ease;
+}
+.kb-bar.kb-hidden {
+  transform: translateY(110%);
+  opacity: 0;
+  pointer-events: none;
+}
+
+
+
+
+
+
+
+
+
