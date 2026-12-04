@@ -3388,6 +3388,7 @@ main .btn,.mid-reservation-btn,.shop-info-actions a,.mobile-sticky a{ text-align
   }
 }
 </style>
+<link rel="stylesheet" href="/assets/komato-bar.css">
 </head>
 <body data-page-align="center">
 <header>
@@ -3500,7 +3501,7 @@ main .btn,.mid-reservation-btn,.shop-info-actions a,.mobile-sticky a{ text-align
 <div><div class="footer-title">INFORMATION</div><div class="footer-links"><a href="news-release.html">ニュースリリース</a><a href="company.html">会社概要</a><a href="privacy.html">プライバシーポリシー</a></div></div>
 </div>
 </footer>
-<div class="mobile-sticky"><a href="monja_komato_menu_final.html#monja-menu">もんじゃ全29種類メニュー</a><a href="#shop-information">店舗を選んで予約</a></div>
+
 <script>
 /* close-mobile-menu-on-scroll */
 (() => {
@@ -3616,6 +3617,32 @@ main .btn,.mid-reservation-btn,.shop-info-actions a,.mobile-sticky a{ text-align
   });
 })();
 </script>
-<script defer src="/assets/komato-sticky-ab.js"></script>
+
+<nav class="kb-bar" aria-label="電話・WEB予約">
+  <div class="kb-row">
+    <details class="kb-details">
+      <summary class="kb-action kb-phone"><span>電話する</span><small>店舗を選択</small></summary>
+      <div class="kb-panel">
+        <div class="kb-panel-head"><span>電話する店舗を選択</span></div>
+        <div class="kb-choices">
+          <a class="kb-choice" href="tel:0364522345"><strong>中目黒</strong><small>中目黒駅 徒歩2分</small></a>
+          <a class="kb-choice" href="tel:0362773390"><strong>東五反田</strong><small>五反田駅 徒歩2分</small></a>
+          <a class="kb-choice" href="tel:0364173302"><strong>西五反田</strong><small>五反田駅 徒歩5分</small></a>
+        </div>
+      </div>
+    </details>
+    <details class="kb-details">
+      <summary class="kb-action kb-book"><span>WEB予約</span><small>店舗を選択</small></summary>
+      <div class="kb-panel">
+        <div class="kb-panel-head"><span>予約する店舗を選択</span></div>
+        <div class="kb-choices">
+          <a class="kb-choice" href="https://yoyaku-tabelog.com/yoyaku/net_booking_form/index?rcd=13286293" target="_blank" rel="noopener"><strong>中目黒</strong><small>中目黒駅 徒歩2分</small></a>
+          <a class="kb-choice" href="https://yoyaku-tabelog.com/yoyaku/net_booking_form/index?rcd=13302209" target="_blank" rel="noopener"><strong>東五反田</strong><small>五反田駅 徒歩2分</small></a>
+          <a class="kb-choice" href="https://yoyaku-tabelog.com/yoyaku/net_booking_form/index?rcd=13318684" target="_blank" rel="noopener"><strong>西五反田</strong><small>五反田駅 徒歩5分</small></a>
+        </div>
+      </div>
+    </details>
+  </div>
+</nav>
 </body>
 </html>
