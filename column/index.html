@@ -138,28 +138,39 @@ footer p{margin:0}
 <script src="/assets/komato-bar.js" defer></script>
 <script>
 /* GA4 conversion click tracking */
-(function(){
-  function gtagSafe(){try{if(window.gtag){window.gtag.apply(null,arguments)}}catch(e){}}
-  document.addEventListener('click',function(e){
-    var a=e.target.closest&&e.target.closest('a[href]');
-    if(!a)return;
-    var href=a.getAttribute('href')||'';
-    var isTel=/^tel:/i.test(href);
-    var isBook=/tabelog\.com\/yoyaku/i.test(href)||/yoyaku\.tabelog\.com/i.test(href);
-    if(!isTel&&!isBook)return;
-    var store=a.closest('[data-store]')?a.closest('[data-store]').getAttribute('data-store'):null;
-    if(!store){var m=(a.textContent||'').match(/中目黒|東五反田|西五反田/);if(m)store=m[0]}
-    if(!store)store='unknown';
-    var label=isTel?'phone_click':'reserve_click';
-    var cta_location=a.closest('.komato-ab-sticky')?'fixed_bar':'existing';
-    gtagSafe('event',label,{event_category:'conversion',event_label:store,store_name:store,link_url:href,cta_location:cta_location,page_path:location.pathname});
-  },true);
-  document.addEventListener('click',function(e){
-    var b=e.target.closest&&e.target.closest('[data-kb]');
-    if(!b)return;
-    gtagSafe('event','kb_bar_click',{event_category:'conversion',event_label:b.getAttribute('data-kb'),cta_location:'fixed_bar',page_path:location.pathname});
-  },true);
+(() => {
+const destinationStore = (href) => {
+if (href.includes('13286293') || href.includes('0364522345') || href.includes('03-6452-2345')) return '中目黒';
+if (href.includes('13302209') || href.includes('0362773390') || href.includes('03-6277-3390')) return '東五反田';
+if (href.includes('13318684') || href.includes('0364173302') || href.includes('03-6417-3302')) return '西五反田';
+return '';
+};
+try {
+const q = new URLSearchParams(location.search);
+if (q.get('utm_source')) sessionStorage.setItem('komato_traffic_source', q.get('utm_source'));
+} catch (e) {}
+document.addEventListener('click', (e) => {
+const a = e.target.closest('a');
+if (!a || typeof gtag !== 'function') return;
+const href = a.getAttribute('href') || '';
+const absoluteHref = a.href || href;
+const params = {
+link_url: absoluteHref,
+link_text: (a.textContent || '').trim().slice(0, 100),
+destination_store: destinationStore(href),
+page_language: 'ja', store_name: destinationStore(href), reservation_provider: 'tabelog',
+booking_route: 'direct',
+ab_variant: window.KOMATO_AB_VARIANT || 'A',
+cta_location: a.closest('.komato-ab-sticky') ? 'fixed_bar' : 'existing',
+traffic_source: (function () { try { return sessionStorage.getItem('komato_traffic_source') || ''; } catch (e) { return ''; } })()
+};
+if (href.startsWith('tel:')) {
+gtag('event', 'phone_click', params);
+} else if (href.includes('yoyaku.tabelog.com')) {
+gtag('event', 'reservation_click', params);
+}
+});
 })();
 </script>
 </body>
-</html>
+  </html>
