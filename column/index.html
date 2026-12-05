@@ -32,7 +32,7 @@ gtag('config', 'G-4XZV7K0KP6');
 </script>
 <link rel="stylesheet" href="/assets/komato-bar.css">
 <style>
-/* TOPページ（index.html）と共通の基本スタイル・ヘッダー・フッター */
+/* TOPページ（index.html）と共通の基本スタイル・ヘッダー・フッター（2026-12-06 ヘッダーバランス修正版：モバイルナビ3列×2行の均等グリッド、ロゴバナーの上下中央揃え） */
 :root{--ivory:#fffdf9;--accent:#b4441f;--terracotta:#c65d3a;--ink:#2a2118;--muted:#7a6f63;--line:rgba(180,144,112,.4);--surface:#fff7ee;--soft:#fff6ea}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -41,12 +41,12 @@ a{color:var(--terracotta);text-decoration:none}
 img{max-width:100%}
 header{position:sticky;top:0;z-index:100;background:rgba(246,240,230,.94);backdrop-filter:blur(4px);border-bottom:1px solid rgba(93,55,32,.08)}
 .header-inner{max-width:1180px;margin:0 auto;padding:8px 20px 4px;display:flex;align-items:center;gap:16px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
-.brand-mark{display:block;flex:0 0 auto}
-.brand-logo-header{display:block;height:56px;width:auto}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink)}
+.brand-mark{display:flex;align-items:center;justify-content:flex-start;flex:0 0 auto;height:60px;overflow:visible}
+.brand-logo-header{display:block;height:60px;width:auto;max-width:300px;object-fit:contain}
 .brand-name{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:26px;font-weight:700;letter-spacing:.06em;color:var(--ink);white-space:nowrap}
-.brand-locations{display:flex;gap:6px}
-.brand-locations span{border:1px solid #c9b8a3;border-radius:999px;background:#fff;font-weight:900;padding:4px 11px;font-size:11px;color:#5b4636}
+.brand-locations{display:flex;flex-direction:column;justify-content:center;align-self:center;gap:1px;padding-left:13px;border-left:1px solid rgba(90,72,56,.20);font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:16px;line-height:1.35;letter-spacing:.08em;font-weight:900;color:#000;white-space:nowrap}
+.brand-locations span{display:block}
 nav.navlinks{margin-left:auto;display:flex;align-items:center;gap:0;font-size:14px}
 .navlinks a{padding:10px 14px;text-decoration:none;color:var(--ink);font-weight:700;border-radius:999px}
 .navlinks a:hover{color:var(--terracotta)}
@@ -74,16 +74,13 @@ footer{background:#f7efe4;border-top:1px solid var(--line);padding:56px 0 32px}
 .column-card-date{margin:0 0 8px;font-size:13px;color:var(--muted)}
 .column-card-title{margin:0 0 10px;font-size:20px;line-height:1.6}
 .column-card-excerpt{margin:0;font-size:15px;line-height:1.9;color:#4a3f33}
-@media (max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;gap:24px}}
+@media (min-width:901px){.navlinks{flex:1 1 auto;justify-content:space-evenly;gap:8px}.navlinks a{flex:0 1 auto;text-align:center;white-space:nowrap}}
+@media (max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;gap:24px}.navlinks{display:none}.mobile-primary-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;border-bottom:1px solid var(--line);font-weight:800;background:rgba(246,240,230,.94)}.mobile-primary-nav a{display:flex;align-items:center;justify-content:center;text-align:center;padding:12px 2px;text-decoration:none;color:var(--terracotta);font-weight:900;font-size:13px;border-right:1px solid rgba(182,151,91,.18)}.mobile-primary-nav a:nth-child(3n){border-right:0}.mobile-primary-nav a:nth-child(-n+3){border-bottom:1px solid rgba(182,151,91,.18)}.mobile-primary-nav a[aria-current="page"]{background:rgba(198,93,58,.10)}}
 @media (max-width:640px){
 .header-inner{padding:8px 12px 4px;gap:10px}
-.brand-logo-header{height:44px}
+.brand-logo-header{height:46px;max-width:220px}
 .brand-name{font-size:20px}
-.brand-locations span{padding:3px 8px;font-size:10px}
-.navlinks{display:none}
-.mobile-primary-nav{display:flex;border-bottom:1px solid var(--line);font-weight:800;background:rgba(246,240,230,.94)}
-.mobile-primary-nav a{flex:1;text-align:center;padding:12px 2px;text-decoration:none;color:var(--terracotta);font-weight:900;font-size:13px}
-.mobile-primary-nav a[aria-current="page"]{background:rgba(198,93,58,.10)}
+.brand-locations{font-size:12px;line-height:1.3;padding-left:8px;letter-spacing:.04em}
 .column-main{padding:32px 20px 56px}
 .column-main h1{font-size:26px}
 .column-card-link{padding:20px}
@@ -95,7 +92,7 @@ footer{background:#f7efe4;border-top:1px solid var(--line);padding:56px 0 32px}
 <header>
   <div class="header-inner">
     <a class="brand" href="/">
-      <span class="brand-mark"><img class="brand-logo-header" src="/assets/stores/logo.png" alt="もんじゃ駒と" width="56" height="56"></span>
+      <span class="brand-mark"><img class="brand-logo-header" src="/assets/stores/logo.png" alt="もんじゃ駒と" width="60" height="60"></span>
       <span class="brand-name">もんじゃ駒と</span>
       <span class="brand-locations"><span>中目黒</span><span>五反田</span></span>
     </a>
@@ -123,23 +120,13 @@ footer{background:#f7efe4;border-top:1px solid var(--line);padding:56px 0 32px}
   <section class="column-list" aria-label="コラム記事一覧">
     <article class="column-card">
       <a class="column-card-link" href="/column/dote/">
-        <p class="column-card-date"><time datetime="2025-12-04">2025年12月4日</time></p>
+        <p class="column-card-date"><time datetime="2026-12-06">2026年12月6日</time></p>
         <h2 class="column-card-title">もんじゃの土手の作り方｜崩れないコツと出汁を入れる順番</h2>
-        <p class="column-card-excerpt">土手が崩れるのは、多くの場合、具材を入れる順番と土手の厚さが原因です。厚さの目安や出汁を入れるタイミングを、写真と手順でわかりやすく解説します。</p>
+        <p class="column-card-excerpt">土手は、炒めた具材を輪の形に寄せて、出汁を真ん中にためる「堤防」です。崩れない要点は、具材の水分・輪の大きさ・出汁の入れ方の3つです。</p>
       </a>
     </article>
   </section>
 </main>
-<div class="kb-bar" data-kb-bar>
-  <div class="kb-bar-inner">
-    <p class="kb-bar-title">お店を選んで、空席を確認する</p>
-    <div class="kb-bar-buttons" role="group" aria-label="店舗選択">
-      <button type="button" class="kb-bar-btn kb-bar-btn--primary" data-kb-store="nakameguro" data-ga-label="中目黒店 空席確認">中目黒店</button>
-      <button type="button" class="kb-bar-btn" data-kb-store="gotanda" data-ga-label="五反田店 空席確認">五反田店</button>
-    </div>
-    <p class="kb-bar-note">タップするとお店のページへ移動します</p>
-  </div>
-</div>
 <footer>
   <div class="wrap footer-grid">
     <div class="footer-recruit">
@@ -158,12 +145,12 @@ footer{background:#f7efe4;border-top:1px solid var(--line);padding:56px 0 32px}
         <a href="/">ページTOP</a>
         <a href="/monja_komato_menu_final.html">メニュー</a>
         <a href="/#shop-information">店舗</a>
-        <a href="/column/">コラム</a>
       </div>
     </div>
     <div>
       <div class="footer-title">INFORMATION</div>
       <div class="footer-links">
+        <a href="/column/">コラム</a>
         <a href="/news-release.html">ニュースリリース</a>
         <a href="/company.html">会社概要</a>
         <a href="/privacy.html">プライバシーポリシー</a>
@@ -171,20 +158,68 @@ footer{background:#f7efe4;border-top:1px solid var(--line);padding:56px 0 32px}
     </div>
   </div>
 </footer>
+<nav class="kb-bar" aria-label="電話・WEB予約">
+<div class="kb-row">
+<details class="kb-details">
+<summary class="kb-action kb-phone"><span>電話する</span><small>店舗を選択</small></summary>
+<div class="kb-panel">
+<div class="kb-panel-head"><span>電話する店舗を選択</span></div>
+<div class="kb-choices">
+<a class="kb-choice" href="tel:0364522345"><strong>中目黒</strong><small>中目黒駅 徒歩2分</small></a>
+<a class="kb-choice" href="tel:0362773390"><strong>東五反田</strong><small>五反田駅 徒歩2分</small></a>
+<a class="kb-choice" href="tel:0364173302"><strong>西五反田</strong><small>五反田駅 徒歩5分</small></a>
+</div>
+</div>
+</details>
+<details class="kb-details">
+<summary class="kb-action kb-book"><span>WEB予約</span><small>店舗を選択</small></summary>
+<div class="kb-panel">
+<div class="kb-panel-head"><span>予約する店舗を選択</span></div>
+<div class="kb-choices">
+<a class="kb-choice" href="https://yoyaku.tabelog.com/yoyaku/net_booking_form/index?rcd=13286293" target="_blank" rel="noopener"><strong>中目黒</strong><small>中目黒駅 徒歩2分</small></a>
+<a class="kb-choice" href="https://yoyaku.tabelog.com/yoyaku/net_booking_form/index?rcd=13302209" target="_blank" rel="noopener"><strong>東五反田</strong><small>五反田駅 徒歩2分</small></a>
+<a class="kb-choice" href="https://yoyaku.tabelog.com/yoyaku/net_booking_form/index?rcd=13318684" target="_blank" rel="noopener"><strong>西五反田</strong><small>五反田駅 徒歩5分</small></a>
+</div>
+</div>
+</details>
+</div>
+</nav>
 <script src="/assets/komato-bar.js" defer></script>
 <script>
-document.querySelectorAll('a[href]').forEach(function(a){
-  a.addEventListener('click',function(){
-    var label = a.dataset.gaLabel || a.textContent.trim().slice(0,40);
-    var section = a.closest('header, footer, .kb-bar, .column-card');
-    var location = section ? (section.className || section.tagName).toString().split(' ')[0] : 'existing';
-    gtag('event','click',{
-      'event_category':'column',
-      'event_label':label,
-      'cta_location':location
-    });
-  });
+/* GA4 conversion click tracking */
+(() => {
+const destinationStore = (href) => {
+if (href.includes('13286293') || href.includes('0364522345') || href.includes('03-6452-2345')) return '中目黒';
+if (href.includes('13302209') || href.includes('0362773390') || href.includes('03-6277-3390')) return '東五反田';
+if (href.includes('13318684') || href.includes('0364173302') || href.includes('03-6417-3302')) return '西五反田';
+return '';
+};
+try {
+const q = new URLSearchParams(location.search);
+if (q.get('utm_source')) sessionStorage.setItem('komato_traffic_source', q.get('utm_source'));
+} catch (e) {}
+document.addEventListener('click', (e) => {
+const a = e.target.closest('a');
+if (!a || typeof gtag !== 'function') return;
+const href = a.getAttribute('href') || '';
+const absoluteHref = a.href || href;
+const params = {
+link_url: absoluteHref,
+link_text: (a.textContent || '').trim().slice(0, 100),
+destination_store: destinationStore(href),
+page_language: 'ja', store_name: destinationStore(href), reservation_provider: 'tabelog',
+booking_route: 'direct',
+ab_variant: window.KOMATO_AB_VARIANT || 'A',
+cta_location: a.closest('.komato-ab-sticky') ? 'fixed_bar' : 'existing',
+traffic_source: (function () { try { return sessionStorage.getItem('komato_traffic_source') || ''; } catch (e) { return ''; } })()
+};
+if (href.startsWith('tel:')) {
+gtag('event', 'phone_click', params);
+} else if (href.includes('yoyaku.tabelog.com')) {
+gtag('event', 'reservation_click', params);
+}
 });
+})();
 </script>
 </body>
 </html>
