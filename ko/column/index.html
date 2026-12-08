@@ -77,7 +77,7 @@ footer{background:#f7efe4;border-top:1px solid var(--line);padding:56px 0 32px}
 .column-card-link:hover .column-card-title{color:var(--terracotta)}
 .column-card-date{margin:0 0 8px;font-size:13px;color:var(--muted)}
 .column-card-title{margin:0 0 10px;font-size:20px;line-height:1.6}
-.column-card-excerpt{margin:0;font-size:15px;line-height:1.9;color:#4a3f33}
+.column-card-excerpt{margin:0;font-size:15px;line-height:1.9;color:#4a3f33}.column-card-link{display:flex!important;gap:20px;align-items:flex-start}.column-card-thumb{flex:0 0 220px;width:220px;aspect-ratio:4/3;object-fit:cover;border-radius:8px}.column-card-body{flex:1;min-width:0}@media(max-width:640px){.column-card-link{flex-direction:column}.column-card-thumb{flex:none;width:100%}}
 @media (min-width:901px){.navlinks{flex:1 1 auto;justify-content:space-evenly;gap:8px}.navlinks a{flex:0 1 auto;text-align:center;white-space:nowrap}}
 @media (max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;gap:24px}.navlinks{display:none}.mobile-primary-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;border-bottom:1px solid var(--line);font-weight:800;background:rgba(246,240,230,.94)}.mobile-primary-nav a{display:flex;align-items:center;justify-content:center;text-align:center;padding:12px 2px;text-decoration:none;color:var(--terracotta);font-weight:900;font-size:13px;border-right:1px solid rgba(182,151,91,.18)}.mobile-primary-nav a:nth-child(3n){border-right:0}.mobile-primary-nav a:nth-child(-n+3){border-bottom:1px solid rgba(182,151,91,.18)}.mobile-primary-nav a[aria-current="page"]{background:rgba(198,93,58,.10)}}
 @media (max-width:640px){
@@ -98,11 +98,11 @@ footer{background:#f7efe4;border-top:1px solid var(--line);padding:56px 0 32px}
   <p class="column-intro">몬자야키 먹는 법과 굽는 법, 재료 고르는 법 등, 알아두면 더 맛있어지는 지식을 전해드립니다.</p>
   <section class="column-list" aria-label="コラム記事一覧">
     <article class="column-card">
-      <a class="column-card-link" href="/ko/column/dote/">
+      <a class="column-card-link" href="/ko/column/dote/"><img class="column-card-thumb" src="/assets/column-dote-teppan.webp" alt="철판 위에서 도테를 만드는 몬자야키" width="1200" height="900" loading="lazy"><div class="column-card-body">
         <p class="column-card-date"><time datetime="2026-12-06">2026년 12월 6일</time></p>
         <h2 class="column-card-title">몬자 도테 만드는 법｜무너지지 않는 요령과 육수 넣는 순서</h2>
         <p class="column-card-excerpt">도테는 볶은 재료를 원 모양으로 모아 육수를 가운데에 고이게 하는 「둑」입니다. 무너지지 않는 요점은 재료의 수분·원의 크기·육수 넣는 법 세 가지입니다.</p>
-      </a>
+      </div></a>
     </article>
   </section>
 </main>
