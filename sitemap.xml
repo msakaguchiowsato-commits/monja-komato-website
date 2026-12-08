@@ -126,4 +126,10 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://monja-komato.jp/column/dote/"/>
     <lastmod>2026-12-09</lastmod>
   </url>
+  <url>
+    <loc>https://monja-komato.jp/column/gotanda-enkai-kanji/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://monja-komato.jp/column/gotanda-enkai-kanji/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monja-komato.jp/column/gotanda-enkai-kanji/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
 </urlset>
