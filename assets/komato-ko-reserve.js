@@ -105,7 +105,8 @@
         ab_variant: window.KOMATO_AB_VARIANT || 'A',
         cta_location: 'ko_selector',
         ad_platform: (function () { try { return sessionStorage.getItem('komato_ad_platform') || 'none'; } catch (e) { return 'none'; } })(),
-        ad_campaign: (function () { try { return sessionStorage.getItem('komato_ad_campaign') || ''; } catch (e) { return ''; } })()
+        ad_campaign: (function () { try { return sessionStorage.getItem('komato_ad_campaign') || ''; } catch (e) { return ''; } })(),
+        transport_type: 'beacon'
       });
     });
     rebuildTimes();
