@@ -112,4 +112,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://monja-komato.jp/privacy.html"/>
     <lastmod>2026-10-22</lastmod>
   </url>
-  <url><loc>https://monja-komato.jp/column/</loc><xhtml:link rel="alternate" hreflang="ja" href="https://monja-komato.jp/column/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://monja-komato.jp/column/"/><lastmod>2026-12-06</lastmod></url><url><loc>https://monja-komato.jp/column/dote/</loc><xhtml:link rel="alternate" hreflang="ja" href="https://monja-komato.jp/column/dote/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://monja-komato.jp/column/dote/"/><lastmod>2026-12-06</lastmod></url></urlset>
+  <url><loc>https://monja-komato.jp/column/</loc><xhtml:link rel="alternate" hreflang="ja" href="https://monja-komato.jp/column/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://monja-komato.jp/column/"/><lastmod>2026-12-06</lastmod></url><url><loc>https://monja-komato.jp/column/dote/</loc><xhtml:link rel="alternate" hreflang="ja" href="https://monja-komato.jp/column/dote/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://monja-komato.jp/column/dote/"/><lastmod>2026-12-06</lastmod></url>  <url>
+    <loc>https://monja-komato.jp/ko/column/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://monja-komato.jp/column/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://monja-komato.jp/ko/column/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monja-komato.jp/column/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://monja-komato.jp/ko/column/dote/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://monja-komato.jp/column/dote/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://monja-komato.jp/ko/column/dote/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://monja-komato.jp/column/dote/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+</urlset>
