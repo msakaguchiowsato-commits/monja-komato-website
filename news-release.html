@@ -148,6 +148,10 @@ html[lang="ko"] header .logo img{
 }
 </style><!-- Google tag (gtag.js) -->
 <script>
+/* komato ad attribution (2026-12-09): on landing, judge whether the session passed Google Ads or Meta Ads; stored for reservation/phone click events. */
+(function(){try{var q=new URLSearchParams(location.search);var p='',c=q.get('utm_campaign')||'';var s=(q.get('utm_source')||'').toLowerCase();if(q.get('gclid'))p='google_ads';else if(q.get('fbclid')||s==='meta'||s==='facebook')p='meta_ads';else if(/^ads_/.test(c))p='google_ads';else if(/^meta_/.test(c))p='meta_ads';if(p){sessionStorage.setItem('komato_ad_platform',p);if(c)sessionStorage.setItem('komato_ad_campaign',c.slice(0,100));}else if(c&&!sessionStorage.getItem('komato_ad_campaign')){sessionStorage.setItem('komato_ad_campaign',c.slice(0,100));}}catch(e){}})();
+</script>
+<script>
 /* komato owner-device GA exclusion: open any page with ?komato_exclude=1 once to exclude this browser, ?komato_exclude=0 to undo */
 (function(){try{var q=new URLSearchParams(location.search);if(q.get('komato_exclude')==='1'){localStorage.setItem('komato_ga_exclude','1');}else if(q.get('komato_exclude')==='0'){localStorage.removeItem('komato_ga_exclude');}if(localStorage.getItem('komato_ga_exclude')==='1'){window['ga-disable-G-KZVZY5K0P8']=true;}}catch(e){}})();
 </script>
@@ -215,7 +219,7 @@ html[lang="ko"] header .logo img{
     const params = {
       link_url: absoluteHref,
       link_text: (a.textContent || '').trim().slice(0, 100),
-      destination_store: destinationStore(href), page_language: 'ja',store_name: destinationStore(href), reservation_provider: 'tabelog', booking_route: 'direct', ab_variant: window.KOMATO_AB_VARIANT || 'A', cta_location: a.closest('.komato-ab-sticky') ? 'fixed_bar' : 'existing'
+      destination_store: destinationStore(href), page_language: 'ja',store_name: destinationStore(href), reservation_provider: 'tabelog', booking_route: 'direct', ab_variant: window.KOMATO_AB_VARIANT || 'A', cta_location: a.closest('.komato-ab-sticky') ? 'fixed_bar' : 'existing', ad_platform: (function () { try { return sessionStorage.getItem('komato_ad_platform') || 'none'; } catch (e) { return 'none'; } })(), ad_campaign: (function () { try { return sessionStorage.getItem('komato_ad_campaign') || ''; } catch (e) { return ''; } })()
     };
 
     if (href.startsWith('tel:')) {

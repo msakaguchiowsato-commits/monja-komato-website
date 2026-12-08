@@ -19,16 +19,20 @@
 <meta name="twitter:image" content="https://monja-komato.jp/assets/c50ce797d4578aec.webp">
 <link rel="icon" href="/assets/favicon.ico">
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-4XZV7K0KP6"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KZVZY5K0P8"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
-gtag('config', 'G-4XZV7K0KP6');
+gtag('config', 'G-KZVZY5K0P8');
+</script>
+<script>
+/* komato ad attribution (2026-12-09): on landing, judge whether the session passed Google Ads or Meta Ads; stored for reservation/phone click events. */
+(function(){try{var q=new URLSearchParams(location.search);var p='',c=q.get('utm_campaign')||'';var s=(q.get('utm_source')||'').toLowerCase();if(q.get('gclid'))p='google_ads';else if(q.get('fbclid')||s==='meta'||s==='facebook')p='meta_ads';else if(/^ads_/.test(c))p='google_ads';else if(/^meta_/.test(c))p='meta_ads';if(p){sessionStorage.setItem('komato_ad_platform',p);if(c)sessionStorage.setItem('komato_ad_campaign',c.slice(0,100));}else if(c&&!sessionStorage.getItem('komato_ad_campaign')){sessionStorage.setItem('komato_ad_campaign',c.slice(0,100));}}catch(e){}})();
 </script>
 <script>
 /* Komato owner-device GA exclusion: open any page with ?komato_exclude=1 once to exclude this browser from GA */
-(function(){try{var p=new URLSearchParams(location.search);if(p.get('komato_exclude')==='1'){localStorage.setItem('komato_ga_excluded','1');}if(localStorage.getItem('komato_ga_excluded')==='1'){window['ga-disable-G-4XZV7K0KP6']=true;}}catch(e){}})();
+(function(){try{var p=new URLSearchParams(location.search);if(p.get('komato_exclude')==='1'){localStorage.setItem('komato_ga_exclude','1');}if(localStorage.getItem('komato_ga_exclude')==='1'){window['ga-disable-G-KZVZY5K0P8']=true;}}catch(e){}})();
 </script>
 <link rel="stylesheet" href="/assets/komato-bar.css">
 <style>
@@ -211,6 +215,8 @@ page_language: 'ja', store_name: destinationStore(href), reservation_provider: '
 booking_route: 'direct',
 ab_variant: window.KOMATO_AB_VARIANT || 'A',
 cta_location: a.closest('.komato-ab-sticky') ? 'fixed_bar' : 'existing',
+ad_platform: (function () { try { return sessionStorage.getItem('komato_ad_platform') || 'none'; } catch (e) { return 'none'; } })(),
+ad_campaign: (function () { try { return sessionStorage.getItem('komato_ad_campaign') || ''; } catch (e) { return ''; } })(),
 traffic_source: (function () { try { return sessionStorage.getItem('komato_traffic_source') || ''; } catch (e) { return ''; } })()
 };
 if (href.startsWith('tel:')) {

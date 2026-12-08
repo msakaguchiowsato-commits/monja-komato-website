@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>食べログ予約ページへ移動中｜もんじゃ駒と 東五反田</title>
+<script>
+/* komato owner-device GA exclusion: open any page with ?komato_exclude=1 once to exclude this browser, ?komato_exclude=0 to undo */
+(function(){try{var q=new URLSearchParams(location.search);if(q.get('komato_exclude')==='1'){localStorage.setItem('komato_ga_exclude','1');}else if(q.get('komato_exclude')==='0'){localStorage.removeItem('komato_ga_exclude');}if(localStorage.getItem('komato_ga_exclude')==='1'){window['ga-disable-G-KZVZY5K0P8']=true;}}catch(e){}})();
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KZVZY5K0P8"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-KZVZY5K0P8');
+</script>
+<style>
+body{margin:0;background:#fffdf9;color:#2d2823;font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;display:flex;align-items:center;justify-content:center;min-height:100svh}
+.box{text-align:center;padding:32px 20px}
+.box p{font-size:16px;line-height:1.8;margin:0 0 20px}
+.box a{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;background:#b52b35;color:#fff;font-weight:700;text-decoration:none;font-size:15px}
+</style>
+</head>
+<body>
+<div class="box">
+<p>食べログの予約ページへ移動しています。<br>自動で移動しない場合は、下のボタンを押してください。</p>
+<a href="https://yoyaku.tabelog.com/yoyaku/net_booking_form/index?rcd=13302209" rel="noopener">食べログで予約する（東五反田）</a>
+</div>
+<script>
+(function(){
+  var dest = 'https://yoyaku.tabelog.com/yoyaku/net_booking_form/index?rcd=13302209';
+  var done = false;
+  function go(){ if(done) return; done = true; location.replace(dest); }
+  try{
+    var q = new URLSearchParams(location.search);
+    var src = (q.get('src') || 'direct').toLowerCase().replace(/[^a-z0-9_]/g,'').slice(0,40) || 'direct';
+    var platform = 'none';
+    if(src === 'google_ads') platform = 'google_ads';
+    else if(src === 'meta_ads') platform = 'meta_ads';
+    else if(src.indexOf('gbp_') === 0) platform = 'gbp';
+    var campaign = (q.get('utm_campaign') || '').slice(0,100);
+    if(typeof gtag === 'function'){
+      gtag('event', 'reservation_click', {
+        destination_store: '東五反田',
+        store_name: '東五反田',
+        reservation_provider: 'tabelog',
+        booking_route: 'redirect',
+        cta_location: 'maps_redirect',
+        traffic_source: src,
+        ad_platform: platform,
+        ad_campaign: campaign,
+        link_url: dest,
+        event_callback: go
+      });
+    }
+  }catch(e){}
+  setTimeout(go, 400);
+})();
+</script>
+</body>
+</html>
