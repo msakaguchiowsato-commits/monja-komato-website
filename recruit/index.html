@@ -256,7 +256,18 @@ body{padding-bottom:74px}
 .salary-main-pay{font-size:27px}
 .salary-sub{font-size:12.5px;gap:12px;margin-bottom:9px}
 }
-</style></head>
+</style><style>
+/* 改行・配置の細部調整 2026-12-11 */
+.recruit-section p,.recruit-card p,.recruit-tl p,.recruit-story p,.recruit-store p,.recruit-sub,.recruit-fit li{word-break:keep-all;overflow-wrap:anywhere}
+.recruit-table td,.recruit-table th{word-break:keep-all;overflow-wrap:anywhere}
+@media(max-width:900px){
+.recruit-tl{flex-direction:column;gap:6px}
+.recruit-tl-time{flex:none}
+.recruit-hero{padding-bottom:20px}
+.line-btn-sub{display:block;margin:12px 0 0}
+}
+</style>
+</head>
 <body>
 <header>
   <div class="wrap nav">
