@@ -231,7 +231,22 @@ body{padding-bottom:74px}
 .line-btn{padding:13px 30px!important;font-size:15px!important}
 }
 </style>
-</head>
+<style>
+.salary-stairs{display:flex;align-items:flex-end;justify-content:center;gap:10px;margin:4px 0 14px}
+.stair{text-align:center}
+.stair-label{display:block;font-size:11px;font-weight:900;color:#756c63;letter-spacing:.06em}
+.stair-pay{display:block;font-weight:900;color:#2d2823;line-height:1.2}
+.stair.s1 .stair-pay{font-size:17px}
+.stair.s2 .stair-pay{font-size:21px}
+.stair.s3 .stair-pay{font-size:29px;color:#b65339}
+.stair.s3 .stair-label{color:#b65339}
+@media(max-width:900px){
+.stair.s1 .stair-pay{font-size:14px}
+.stair.s2 .stair-pay{font-size:17px}
+.stair.s3 .stair-pay{font-size:23px}
+.salary-stairs{gap:7px;margin-bottom:10px}
+}
+</style></head>
 <body>
 <header>
   <div class="wrap nav">
@@ -265,7 +280,12 @@ body{padding-bottom:74px}
 <p class="recruit-kicker">RECRUIT / 正社員募集</p>
 <h1>未経験から、店長を目指す。</h1>
 <p class="recruit-sub">中目黒・五反田のもんじゃ・鉄板焼き居酒屋「もんじゃ駒と」で、店を任せられる社員を迎えます。3店舗だから、店長までの距離が短い会社です。</p>
-<div class="recruit-points"><span>月給 <b>30万円〜</b></span><span>経験者 <b>35万円〜</b></span><span>店長昇格時 <b>38万円〜</b></span><span><b>完全週休2日</b>・年間休日110日</span><span>昇給 <b>年4回評価</b></span><span>転居なし</span></div>
+<div class="salary-stairs">
+<div class="stair s1"><span class="stair-label">未経験</span><span class="stair-pay">月給30万円〜</span></div>
+<div class="stair s2"><span class="stair-label">経験者</span><span class="stair-pay">35万円〜</span></div>
+<div class="stair s3"><span class="stair-label">店長昇格時</span><span class="stair-pay">38万円〜</span></div>
+</div>
+<div class="recruit-points"><span><b>完全週休2日</b>・年間休日110日</span><span>昇給 <b>年4回評価</b></span><span>転居なし</span></div>
 <a class="line-btn" href="https://lin.ee/TFDR38O" target="_blank" rel="noopener" data-recruit-line="cta_fv">LINEで話を聞いてみる</a><a class="line-btn-sub" href="#requirements">募集要項を見る</a>
 <p class="recruit-note" style="margin-top:12px">履歴書不要。話を聞くだけ・店舗見学だけでも構いません。電話での質問も受け付けます（中目黒 <a href="tel:0364522345" data-recruit-apply="phone">03-6452-2345</a>）。</p>
 </div>
