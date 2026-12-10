@@ -6,9 +6,9 @@
   if (!bar) return;
   var targets = document.querySelectorAll('[data-kb-watch]');
   if (!targets.length) return;
-  var visible = 0;
+  var visibleTargets = new Set();
   function update() {
-    var hide = visible > 0;
+    var hide = visibleTargets.size > 0;
     bar.classList.toggle('kb-hidden', hide);
     if (hide) {
       var panel = bar.querySelector('details[open]');
@@ -17,9 +17,8 @@
   }
   var observer = new IntersectionObserver(function (entries) {
     entries.forEach(function (entry) {
-      visible += entry.isIntersecting ? 1 : -1;
+      if (entry.isIntersecting) { visibleTargets.add(entry.target); } else { visibleTargets.delete(entry.target); }
     });
-    if (visible < 0) visible = 0;
     update();
   }, { threshold: 0 });
   targets.forEach(function (target) { observer.observe(target); });
