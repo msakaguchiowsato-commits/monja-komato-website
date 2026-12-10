@@ -118,7 +118,7 @@ footer{background:#f7efe4;border-top:1px solid var(--line);padding:56px 0 32px}
 .recruit-points span{border:1px solid #cabba2;border-radius:999px;padding:7px 13px;background:#fff;font-size:13px;font-weight:800;color:#2d2823}
 .recruit-points b{color:#b65339}
 .recruit-apply-btn{display:inline-block;background:linear-gradient(180deg,#c15c3e,#a8452a);color:#fff;text-decoration:none;font-weight:900;font-size:16px;padding:15px 42px;border-radius:999px;box-shadow:0 8px 20px rgba(168,69,42,.25)}
-.recruit-section{max-width:760px;margin:0 auto;padding:34px 20px 6px}
+.recruit-timeline{display:flex;flex-direction:column;gap:14px;margin:20px 0 26px}.recruit-tl{display:flex;gap:14px;background:#fff;border:1px solid #e5d8d2;border-radius:12px;padding:14px 16px}.recruit-tl-time{flex:0 0 128px;font-weight:700;color:#b65339;font-size:14px}.recruit-tl p{margin:4px 0 0;color:#5a4a44;font-size:14px;line-height:1.7}.recruit-grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}@media(max-width:900px){.recruit-grid3{grid-template-columns:1fr}}.recruit-card{background:#fff;border:1px solid #e5d8d2;border-radius:12px;padding:16px}.recruit-card h3{margin:0 0 8px;font-size:16px}.recruit-card p{margin:0;color:#5a4a44;font-size:14px;line-height:1.7}.recruit-section{max-width:760px;margin:0 auto;padding:34px 20px 6px}
 .recruit-section h2{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:23px;margin:0 0 16px;color:#2d2823;border-bottom:2px solid #e3d8ca;padding-bottom:8px}
 .recruit-section p{font-size:15px;line-height:2;color:#4a4238}
 .recruit-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
@@ -210,7 +210,7 @@ body{padding-bottom:74px}
 .recruit-icons{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:18px auto 4px;max-width:760px;padding:0 20px}
 .recruit-icons span{background:#fff;border:1px solid #cabba2;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:800;color:#2d2823}
 .recruit-icons b{color:#b65339}
-.line-btn{display:inline-block;background:#06c755;color:#fff;text-decoration:none;font-weight:900;font-size:16px;padding:15px 40px;border-radius:999px;box-shadow:0 8px 20px rgba(6,199,85,.28)}
+.recruit-micro{text-align:center;font-size:13px;font-weight:700;color:#0a7a3d;margin:14px 0 8px}.line-btn{display:inline-block;background:#06c755;color:#fff;text-decoration:none;font-weight:900;font-size:16px;padding:15px 40px;border-radius:999px;box-shadow:0 8px 20px rgba(6,199,85,.28)}
 .line-btn-sub{display:inline-block;margin-left:10px;color:#b65339;font-weight:900;font-size:15px;text-decoration:none}
 .recruit-cta-block{text-align:center;margin:24px 0 6px}
 .recruit-cta-block p{font-size:13px;color:#756c63;margin:10px 0 0}
@@ -288,13 +288,13 @@ body{padding-bottom:74px}
 <div class="recruit-hero-photo" role="img" aria-label="鉄板で料理を仕上げるスタッフ"></div>
 <div class="recruit-hero-inner">
 <p class="recruit-kicker">RECRUIT / 正社員募集</p>
-<h1>未経験から、店長を目指す。</h1>
-<p class="recruit-sub">中目黒・五反田のもんじゃ・鉄板焼き居酒屋「もんじゃ駒と」で、店を任せられる社員を迎えます。3店舗だから、店長までの距離が短い会社です。</p>
+<h1>未経験でも月給30万円〜、<br>ちゃんと休める鉄板居酒屋。</h1>
+<p class="recruit-sub">完全週休2日・年間休日110日。経験者は月給35万円〜、店長昇格時は38万円〜。3店舗だからこそ風通しが良く、無理なく長く働ける環境です。</p>
 <div class="salary-main"><span class="salary-main-label">経験者</span><span class="salary-main-pay">月給35万円〜</span></div>
 <div class="salary-sub"><span>未経験 <b>30万円〜</b></span><span>店長昇格時 <b>38万円〜</b></span></div>
-<div class="recruit-points"><span><b>完全週休2日</b>・年間休日110日</span><span>昇給 <b>年4回評価</b></span><span>転居なし</span></div>
-<a class="line-btn" href="https://lin.ee/TFDR38O" target="_blank" rel="noopener" data-recruit-line="cta_fv">LINEで話を聞いてみる</a><a class="line-btn-sub" href="#requirements">募集要項を見る</a>
-<p class="recruit-note" style="margin-top:12px">履歴書不要。話を聞くだけ・店舗見学だけでも構いません。電話での質問も受け付けます（中目黒 <a href="tel:0364522345" data-recruit-apply="phone">03-6452-2345</a>）。</p>
+<div class="recruit-points"><span><b>連休も取れる</b></span><span>希望休はシフト次第で<b>何日でも</b></span><span>未経験スタート<b>約半分</b></span></div>
+<p class="recruit-micro">＼ 履歴書不要・30秒で完了！質問だけでもOK ／</p><a class="line-btn" href="https://lin.ee/TFDR38O" target="_blank" rel="noopener" data-recruit-line="cta_fv">LINEで気軽に話を聞いてみる</a><a class="line-btn-sub" href="#requirements">募集要項を見る</a>
+<p class="recruit-note" style="margin-top:12px">LINEの返信は8時間以内を目安にしています。話を聞くだけ・店舗見学だけでも構いません。電話での質問も受け付けます（中目黒 <a href="tel:0364522345" data-recruit-apply="phone">03-6452-2345</a>）。</p>
 </div>
 </section>
 
@@ -324,13 +324,27 @@ body{padding-bottom:74px}
 </section>
 
 <section class="recruit-section">
+<h2>1日の流れと、現場の実態</h2>
+<div class="recruit-timeline">
+<div class="recruit-tl"><span class="recruit-tl-time">営業開始の1時間前</span><div><strong>出勤・仕込み</strong><p>出勤は夜。営業開始の1時間前に店に入り、その日の仕込みと開店準備をします。</p></div></div>
+<div class="recruit-tl"><span class="recruit-tl-time">営業中</span><div><strong>鉄板と接客</strong><p>1日2〜4人で店を回します。お客様の目の前で焼くのが駒とのスタイルです。まかないは自分で作って食べます。</p></div></div>
+<div class="recruit-tl"><span class="recruit-tl-time">営業終了〜1時間後</span><div><strong>締め・退勤</strong><p>退勤は営業終了時間か、その1時間後くらい。締め作業をして帰ります。</p></div></div>
+</div>
+<div class="recruit-grid3">
+<div class="recruit-card"><h3>シフトと休み</h3><p>シフトは月2回提出。希望休はシフト次第で何日でも取れて、連休の実績もあります。</p></div>
+<div class="recruit-card"><h3>働く仲間</h3><p>1店舗に社員1名とアルバイト約6名。未経験スタートは約半分です。服装は自由で、制服の貸与はありません。</p></div>
+<div class="recruit-card"><h3>店長までの距離</h3><p>入社から最短2か月で店長になった社員がいます。評価は3か月に1回。3店舗だからこそ、店長までの距離が短い会社です。</p></div>
+</div>
+</section>
+
+<section class="recruit-section">
 <h2>給与の内訳</h2>
 <table class="recruit-table">
 <tr><th>未経験</th><td>月給 <strong>300,000円〜</strong><br>基本給224,000円＋固定残業代76,000円（45時間分）</td></tr>
 <tr><th>経験者</th><td>月給 <strong>350,000円〜</strong><br>例・35万円：基本給262,000円＋固定残業代88,000円（45時間分）</td></tr>
 <tr><th>店長昇格時</th><td>月給 <strong>380,000円〜</strong><br>例・38万円：基本給270,000円＋役職手当20,000円＋固定残業代90,000円（45時間分）</td></tr>
 </table>
-<p><strong>固定残業代は、残業がない月も満額支給します。</strong></p>
+<p><strong>固定残業代は、残業がない月も満額支給します。45時間を超えた分と深夜割増（22時以降25%）は別途支給します。</strong></p>
 <p class="recruit-note">年収モデル：未経験370万円〜／経験者430万円〜／店長昇格時466万円〜（月給×12か月＋賞与年2回・各回5万円程度。深夜割増は含みません）。賞与は年2回（各回5万円程度・業績連動）。昇給は年4回の評価（3か月ごと）で機会があります。</p>
 <p><strong>休日：</strong>完全週休2日制（シフト制）・月8〜9日・年間110日。内訳は週休2日＋年末年始休業（12/30〜1/2）＋お盆2日。有給休暇あり。休みの希望はシフト提出時に出して調整します。</p>
 <div class="recruit-cta-block"><a class="line-btn" href="https://lin.ee/TFDR38O" target="_blank" rel="noopener" data-recruit-line="cta_salary">LINEで応募・話を聞く</a><p>給与や休日の質問だけでも構いません。</p></div>
