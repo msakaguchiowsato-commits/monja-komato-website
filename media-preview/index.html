@@ -1,0 +1,69 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>メディア欄 デザイン案</title>
+<style>
+body{margin:0;background:#f6f1e7;color:#2e2824;font-family:"Hiragino Kaku Gothic ProN",sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:40px 20px 80px}
+h1{font-size:18px;text-align:center;letter-spacing:.1em}
+.case-label{margin:56px 0 14px;font-size:13px;font-weight:700;color:#9b3b2b;letter-spacing:.15em}
+/* 案A */
+.a-band{border-top:1px solid rgba(46,40,36,.3);border-bottom:1px solid rgba(46,40,36,.3);padding:22px 6px;display:flex;align-items:center;gap:26px}
+.a-band img{width:150px;height:auto}
+.a-band .txt{flex:1}
+.a-band .meta{font-size:11px;letter-spacing:.22em;color:#7a7066;margin-bottom:6px}
+.a-band .main{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:16px;letter-spacing:.06em;line-height:1.7}
+.a-band .sub{font-size:12.5px;color:#7a7066;margin-top:4px}
+.a-band .more{font-size:12px;letter-spacing:.15em;color:#9b3b2b;white-space:nowrap}
+/* 案B */
+.b-card{background:#efe8da;border:1px solid rgba(46,40,36,.25);outline:1px solid rgba(46,40,36,.15);outline-offset:4px;padding:44px;display:flex;gap:40px}
+.b-card .ph{flex:0 0 44%}
+.b-card .ph img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.b-card .tx{flex:1}
+.b-card .meta{display:flex;justify-content:space-between;font-size:11px;letter-spacing:.2em;color:#7a7066;border-bottom:1px solid rgba(46,40,36,.25);padding-bottom:10px}
+.b-card img.logo{width:170px;height:auto;margin:22px 0 6px}
+.b-card h2{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:23px;line-height:1.5;margin:6px 0 8px}
+.b-card .store{font-size:12px;color:#9b3b2b;letter-spacing:.12em;margin-bottom:14px}
+.b-card p{font-size:14.5px;line-height:1.95;margin:0 0 18px}
+.b-card .link{font-size:13px;color:#9b3b2b;letter-spacing:.08em}
+/* 案C */
+.c-box{max-width:840px;margin:0 auto;border-top:1.5px solid #2e2824;border-bottom:1.5px solid #2e2824;padding:6px 0}
+.c-inner{border-top:.5px solid rgba(46,40,36,.4);border-bottom:.5px solid rgba(46,40,36,.4);display:flex}
+.c-vert{flex:0 0 72px;border-right:1px solid rgba(46,40,36,.25);display:flex;flex-direction:column;align-items:center;padding:26px 0;gap:14px}
+.c-vert .seal{width:20px;height:20px;border:1px solid #9b3b2b;color:#9b3b2b;font-size:12px;display:flex;align-items:center;justify-content:center;font-family:"Yu Mincho",serif}
+.c-vert .v{writing-mode:vertical-rl;font-family:"Yu Mincho",serif;font-size:13px;letter-spacing:.3em}
+.c-main{flex:1;padding:30px 36px}
+.c-main img{width:200px;height:auto}
+.c-main .feat{font-size:13px;color:#7a7066;margin:12px 0 10px;letter-spacing:.05em}
+.c-main p{font-size:14px;line-height:1.9;margin:0}
+@media(max-width:700px){.a-band{flex-direction:column;align-items:flex-start}.b-card{flex-direction:column;padding:26px 20px}.c-main{padding:22px 20px}}
+</style></head><body><div class="wrap">
+<h1>メディア欄 デザイン案（3案）</h1>
+
+<div class="case-label">案A：誌面キャプション帯型（控えめ）</div>
+<div class="a-band">
+<img src="/assets/otonano-logo.webp" alt="おとなの週末">
+<div class="txt"><div class="meta">FEATURED IN — MEDIA</div>
+<div class="main">グルメ情報誌『おとなの週末』にて、中目黒店をご紹介いただきました。</div>
+<div class="sub">「“鶏軟骨のとろぷるもんじゃ”に納得　月島の老舗の味を継ぐ『もんじゃ駒と』」</div></div>
+<div class="more">詳しく見る →</div>
+</div>
+
+<div class="case-label">案B：見開きコラム型（写真＋誌面）</div>
+<div class="b-card">
+<div class="ph"><img src="/assets/cc373d29bd159e4a.webp" alt="鉄板でもんじゃを焼く様子"></div>
+<div class="tx"><div class="meta"><span>FEATURED IN</span><span>MEDIA</span></div>
+<img class="logo" src="/assets/otonano-logo.webp" alt="おとなの週末">
+<h2>『おとなの週末』に<br>掲載されました</h2>
+<div class="store">中目黒店</div>
+<p>グルメ情報誌『おとなの週末』で、中目黒店が紹介されました。「“鶏軟骨のとろぷるもんじゃ”に納得　月島の老舗の味を継ぐ『もんじゃ駒と』」。鉄板を囲む席で、スタッフが目の前で焼き上げます。</p>
+<div class="link">掲載されたお店を見る →</div></div>
+</div>
+
+<div class="case-label">案C：本の帯・栞型（縦書き）</div>
+<div class="c-box"><div class="c-inner">
+<div class="c-vert"><div class="seal">誌</div><div class="v">雑誌掲載</div></div>
+<div class="c-main">
+<img src="/assets/otonano-logo.webp" alt="おとなの週末">
+<div class="feat">中目黒店をご紹介いただきました</div>
+<p>「“鶏軟骨のとろぷるもんじゃ”に納得　月島の老舗の味を継ぐ『もんじゃ駒と』」。気取らず飲めて、しっかり旨い。そんな中目黒の夜に寄り添うもんじゃと肴を取り上げていただいています。</p>
+</div></div></div>
+
+</div></body></html>
