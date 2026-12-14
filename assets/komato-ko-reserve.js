@@ -71,17 +71,33 @@
       peopleEl.appendChild(o);
     }
     const rebuildTimes = () => {
+      // Keep the visitor's chosen time across date changes (2026-12-14 fix:
+      // previously every date change reset the time to 19:00). If the chosen
+      // time is not offered on the new date (e.g. weekday/weekend hours
+      // differ), fall back to the nearest offered time; first load uses 19:00.
+      const prev = timeEl.value;
+      const target = prev
+        ? Number(prev.slice(0, 2)) * 60 + Number(prev.slice(2))
+        : 19 * 60;
       const d = new Date(`${dateEl.value}T12:00:00+09:00`);
       const day = d.getDay();
       const ranges = (day === 0 || day === 6) ? s.hours.weekend : s.hours.weekday;
-      timeEl.innerHTML = '';
+      const values = [];
       ranges.forEach(([from, to]) => {
-        for (let m = from; m <= to; m += 15) {
-          const o = document.createElement('option');
-          o.value = paramTime(m); o.textContent = fmtTime(m);
-          if (m === 19 * 60) o.selected = true;
-          timeEl.appendChild(o);
-        }
+        for (let m = from; m <= to; m += 15) values.push(m);
+      });
+      let chosen = values[0];
+      let best = Infinity;
+      values.forEach(m => {
+        const diff = Math.abs(m - target);
+        if (diff < best) { best = diff; chosen = m; }
+      });
+      timeEl.innerHTML = '';
+      values.forEach(m => {
+        const o = document.createElement('option');
+        o.value = paramTime(m); o.textContent = fmtTime(m);
+        if (m === chosen) o.selected = true;
+        timeEl.appendChild(o);
       });
       update();
     };
