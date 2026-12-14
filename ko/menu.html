@@ -1031,7 +1031,7 @@ header .nav-right{
       destination_store: destinationStore(href),
       page_language: 'ko',
       ab_variant: window.KOMATO_AB_VARIANT || 'A',
-      cta_location: a.closest('.komato-ab-sticky') ? 'fixed_bar' : 'existing', ad_platform: (function () { try { return sessionStorage.getItem('komato_ad_platform') || 'none'; } catch (e) { return 'none'; } })(), ad_campaign: (function () { try { return sessionStorage.getItem('komato_ad_campaign') || ''; } catch (e) { return ''; } })()
+      cta_location: a.closest('.kb-bar, .komato-ab-sticky') ? 'fixed_bar' : 'existing', ad_platform: (function () { try { return sessionStorage.getItem('komato_ad_platform') || 'none'; } catch (e) { return 'none'; } })(), ad_campaign: (function () { try { return sessionStorage.getItem('komato_ad_campaign') || ''; } catch (e) { return ''; } })()
     };
 
     if (href.startsWith('tel:')) {

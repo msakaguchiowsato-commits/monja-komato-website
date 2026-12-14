@@ -223,7 +223,7 @@ destination_store: destinationStore(href),
 page_language: 'ja', store_name: destinationStore(href), reservation_provider: 'tabelog',
 booking_route: 'direct',
 ab_variant: window.KOMATO_AB_VARIANT || 'A',
-cta_location: a.closest('.komato-ab-sticky') ? 'fixed_bar' : 'existing',
+cta_location: a.closest('.kb-bar, .komato-ab-sticky') ? 'fixed_bar' : 'existing',
 ad_platform: (function () { try { return sessionStorage.getItem('komato_ad_platform') || 'none'; } catch (e) { return 'none'; } })(),
 ad_campaign: (function () { try { return sessionStorage.getItem('komato_ad_campaign') || ''; } catch (e) { return ''; } })(),
 traffic_source: (function () { try { return sessionStorage.getItem('komato_traffic_source') || ''; } catch (e) { return ''; } })()
