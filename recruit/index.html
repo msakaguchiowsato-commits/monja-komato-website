@@ -243,6 +243,16 @@ body{padding-bottom:74px}
 .recruit-micro{text-align:center;font-size:13px;font-weight:700;color:#0a7a3d;margin:14px 0 8px}.line-btn{display:inline-block;background:#06c755;color:#fff;text-decoration:none;font-weight:900;font-size:16px;padding:15px 40px;border-radius:999px;box-shadow:0 8px 20px rgba(6,199,85,.28)}
 .line-btn-sub{display:inline-block;margin-left:10px;color:#b65339;font-weight:900;font-size:15px;text-decoration:none}
 .recruit-cta-block{text-align:center;margin:24px 0 6px}
+.dept-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0 6px}
+.dept-card{background:#fff;border:1px solid #e5d8d2;border-radius:12px;padding:16px}
+.dept-card h3{color:#91392c;margin:0 0 10px}
+.dept-card ul{list-style:none;margin:0;padding:0}
+.dept-card li{padding:8px 0;border-top:1px solid #f0e6df;font-size:14px;line-height:1.7}
+.dept-card li:first-child{border-top:none;padding-top:0}
+.dept-card li b{color:#5b3a2e}
+.dept-note{background:#faf3ec;border:1px solid #e5d8d2;border-radius:12px;padding:14px 16px;font-size:14px;line-height:1.8;margin:16px 0 0}
+@media(max-width:700px){.dept-cards{grid-template-columns:1fr}}
+
 .recruit-cta-block p{font-size:13px;color:#756c63;margin:10px 0 0}
 .recruit-stories{display:grid;grid-template-columns:1fr;gap:12px}
 @media(min-width:901px){.recruit-stories{grid-template-columns:repeat(3,1fr)}}
@@ -421,6 +431,30 @@ body{padding-bottom:74px}
 <img src="/assets/recruit-staff-group.webp" alt="鉄板を囲むスタッフ" loading="lazy">
 <img src="/assets/recruit-staff-two.webp" alt="スタッフ2名" loading="lazy">
 </div>
+<section class="recruit-section" id="departments">
+<h2>“ただの店員”で終わらない。</h2>
+<p>もんじゃ駒との仕事は、料理と接客だけではありません。商品づくりから広告、数字の管理まで、店を動かす9つの仕事があります。大手チェーンでは本部の専門部署が担う仕事も、3店舗の駒とでは、店に立ちながら関われます。「店」ではなく、「あなた」の名前で呼ばれ、会いに来てもらえるプロを目指す仕事です。</p>
+<div class="dept-cards">
+<div class="dept-card"><h3>魅せる・創る</h3><ul>
+<li><b>商品づくり</b>：もんじゃ29種の焼きと仕込み。自分の名前がついた一皿が売れる実感が持てます</li>
+<li><b>ビジュアル管理</b>：盛り付け、器、店頭と店内の見せ方。「センスがいい」と言われる空間づくり</li>
+<li><b>広告管理</b>：SNSの写真と場面づくり、投稿の効果を数字で見る。人を集められる力</li>
+</ul></div>
+<div class="dept-card"><h3>支える・再現する</h3><ul>
+<li><b>店舗管理</b>：営業の立ち上げから締めまで。団体宴会の段取りと、店の空気づくり</li>
+<li><b>人材管理</b>：アルバイトのシフト作成と教育。「できるところに注目し、評価し、伸ばす」育て方</li>
+<li><b>マニュアル管理</b>：焼き方と接客の標準化。自分の技を言葉と仕組みに変える力</li>
+</ul></div>
+<div class="dept-card"><h3>稼ぐ・伸ばす</h3><ul>
+<li><b>売上管理</b>：日次売上と予約の把握。客単価とリピートを数字で改善する</li>
+<li><b>経費管理</b>：仕入れの発注と在庫、原価の管理。利益を残す商売感覚</li>
+<li><b>予算管理</b>：月の予算と実績の差を見る。販促の費用対効果を判断する経営の数字感覚</li>
+</ul></div>
+</div>
+<p>関わる部門は、習熟に応じて広がります。入社からの進み方は、下の「成長への道程」で紹介しています。</p>
+<p class="dept-note">最初から9部門すべてを任せるわけではありません。覚えることは多く、同じ作業の繰り返しだけをしたい人には向かない仕事です。その代わり、どこに行っても通用する「店を回す力」が身につきます。</p>
+<div class="recruit-cta-block"><p>まずは話を聞くだけでも大歓迎です。店舗見学もできます。</p><a class="line-btn" href="https://lin.ee/TFDR38O" target="_blank" rel="noopener" data-recruit-line="cta_departments">LINEで気軽に話を聞いてみる</a></div>
+</section>
 <section class="recruit-section">
 <h2>給与の内訳</h2>
 <table class="recruit-table">
@@ -448,8 +482,8 @@ body{padding-bottom:74px}
 <h2>成長への道程</h2>
 <div class="recruit-steps">
 <div class="recruit-step"><b>STEP1 入社と研修</b><p>ホールと鉄板の焼き方を覚えます。もんじゃは目の前で焼くので、調理と接客の両方が身につきます。</p></div>
-<div class="recruit-step"><b>STEP2 店舗マネジメント習得</b><p>持ち場を任され、発注・シフト・売上管理を覚えます。副店長の業務に入ります。</p></div>
-<div class="recruit-step"><b>STEP3 店長昇格</b><p>店をお任せします（店長昇格時は月給38万円〜）。新店の立ち上げにも関われます。</p></div>
+<div class="recruit-step"><b>STEP2 店舗マネジメント習得</b><p>持ち場を任され、発注・シフト・売上管理など、部門の仕事を担います。適性と希望に合わせて、関わる部門を広げていきます。副店長の業務に入ります。</p></div>
+<div class="recruit-step"><b>STEP3 店長昇格</b><p>店をお任せします（店長昇格時は月給38万円〜）。9部門を統括し、店の数字と人に責任を持ちます。新店の立ち上げにも関われます。</p></div>
 </div>
 <p>開業から半年ほどで入った最初の社員が店を任せられるようになり、2店舗目が可能になりました。店長までの距離が短いのが、この会社の強みです。実際に、未経験から入って店長になった社員がいます。</p>
 </section>
@@ -478,7 +512,7 @@ body{padding-bottom:74px}
 <table class="recruit-table">
 <tr><th>募集者</th><td>株式会社澄み駒（もんじゃ駒と）</td></tr>
 <tr><th>雇用形態</th><td>正社員</td></tr>
-<tr><th>業務</th><td>雇入れ直後：ホール・キッチン業務（鉄板調理・接客・仕込み）<br>変更の範囲：店長業務、店舗運営管理、新店立ち上げ等会社の定める業務</td></tr>
+<tr><th>業務</th><td>雇入れ直後：ホール接客、鉄板・キッチン調理、店舗運営補助<br>変更の範囲：当社運営3店舗における接客・調理、商品づくり、人材管理、広告管理、店舗管理、マニュアル管理、売上・経費・予算管理、ビジュアル管理など、店舗経営に関わる業務全般</td></tr>
 <tr><th>就業場所</th><td>雇入れ直後：もんじゃ駒と 東五反田店／西五反田店のいずれか（希望考慮）<br>変更の範囲：会社が運営する都内各店舗および将来の新規出店店舗</td></tr>
 <tr><th>勤務時間</th><td>シフト制。店舗の営業時間に開店準備と締め作業を加えた<wbr>時間帯（東五反田17:00〜翌3:00／西五反田 平日17:00〜23:00・土日祝12:00〜23:00）</td></tr>
 <tr><th>給与</th><td>月給30万円〜（店長昇格時38万円〜）。</td></tr>
