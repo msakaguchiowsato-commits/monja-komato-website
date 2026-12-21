@@ -145,10 +145,7 @@ footer{background:#f7efe4;border-top:1px solid var(--line);padding:56px 0 32px}
   <div class="column-hero-kicker">COLUMN</div>
   <h1>もんじゃ とか…<br>その他とか</h1>
   <p class="column-intro">もんじゃ焼きの食べ方や焼き方、<br>具材の選び方など、<br>知っておくと美味しくなる知識を<br>お届けします。</p>
-  <section class="column-list" aria-label="記事一覧">
-    <article class="column-card"><a class="column-card-link" href="/column/tabegoro/"><img class="column-card-thumb" src="/assets/column-tabegoro.webp" alt="湯気が上がる鉄板とスタッフの手元" width="1200" height="900" loading="lazy"><div class="column-card-body"><h2 class="column-card-title">もんじゃの食べ頃はいつ？焼き上がりの見分け方</h2></div></a></article><article class="column-card"><a class="column-card-link" href="/column/okoge/"><img class="column-card-thumb" src="/assets/column-okoge.webp" alt="フチが泡立つ焼き上がりのもんじゃ" width="1200" height="900" loading="lazy"><div class="column-card-body"><h2 class="column-card-title">もんじゃのおこげの作り方｜押し焼きでパリッとさせる方法</h2></div></a></article><article class="column-card"><a class="column-card-link" href="/column/gotanda-enkai-kanji/"><img class="column-card-thumb" src="/assets/column-enkai-tables.webp" alt="西五反田店の鉄板テーブル席" width="1200" height="900" loading="lazy"><div class="column-card-body"><h2 class="column-card-title">五反田で宴会の幹事を任されたら｜人数別のお店の選び方</h2></div></a></article>
-    <article class="column-card"><a class="column-card-link" href="/column/dote/"><img class="column-card-thumb" src="/assets/column-dote-teppan.webp" alt="鉄板の上で土手を作るもんじゃ焼き" width="1200" height="900" loading="lazy"><div class="column-card-body"><h2 class="column-card-title">もんじゃの土手の作り方｜崩れないコツと出汁を入れる順番</h2></div></a></article>
-  </section>
+  <section class="column-list" aria-label="記事一覧"><article class="column-card"><a class="column-card-link" href="/column/gotanda-shinya/"><img class="column-card-thumb" src="/assets/column-shinya.webp" alt="夜の五反田の街並み" width="1200" height="900" loading="lazy"><div class="column-card-body"><h2 class="column-card-title">五反田で深夜まで開いている居酒屋の選び方｜二軒目の使い方</h2></div></a></article><article class="column-card"><a class="column-card-link" href="/column/tabegoro/"><img class="column-card-thumb" src="/assets/column-tabegoro.webp" alt="湯気が上がる鉄板とスタッフの手元" width="1200" height="900" loading="lazy"><div class="column-card-body"><h2 class="column-card-title">もんじゃの食べ頃はいつ？焼き上がりの見分け方</h2></div></a></article><article class="column-card"><a class="column-card-link" href="/column/okoge/"><img class="column-card-thumb" src="/assets/column-okoge.webp" alt="フチが泡立つ焼き上がりのもんじゃ" width="1200" height="900" loading="lazy"><div class="column-card-body"><h2 class="column-card-title">もんじゃのおこげの作り方｜押し焼きでパリッとさせる方法</h2></div></a></article><article class="column-card"><a class="column-card-link" href="/column/gotanda-enkai-kanji/"><img class="column-card-thumb" src="/assets/column-enkai-tables.webp" alt="西五反田店の鉄板テーブル席" width="1200" height="900" loading="lazy"><div class="column-card-body"><h2 class="column-card-title">五反田で宴会の幹事を任されたら｜人数別のお店の選び方</h2></div></a></article><article class="column-card"><a class="column-card-link" href="/column/dote/"><img class="column-card-thumb" src="/assets/column-dote-teppan.webp" alt="鉄板の上で土手を作るもんじゃ焼き" width="1200" height="900" loading="lazy"><div class="column-card-body"><h2 class="column-card-title">もんじゃの土手の作り方｜崩れないコツと出汁を入れる順番</h2></div></a></article></section><div class="column-next"><a href="/column-preview/page2/">次のページへ</a></div>
 </main>
 <footer>
   <div class="wrap footer-grid">
@@ -252,6 +249,15 @@ gtag('event', 'reservation_click', params);
 .column-list .column-card-body{flex:1!important;min-width:0!important;padding:0!important;text-align:left!important}
 .column-list .column-card-title{text-align:left!important;font-size:16px!important;line-height:1.55!important;margin:0!important}
 .column-list .column-card-link::after{content:"›";font-size:22px;color:#b08d57;flex:0 0 auto;padding-right:4px}
+.column-next{max-width:720px;margin:28px auto 0;text-align:center}
+.column-next a{display:inline-block;padding:14px 44px;border:1px solid #b08d57;border-radius:999px;color:#7a5c2e;font-size:16px;text-decoration:none;background:#fff}
+.theme-list{max-width:720px;margin:0 auto}
+.theme-item{border-bottom:1px solid #e3d9c8}
+.theme-item:first-child{border-top:1px solid #e3d9c8}
+.theme-item a{display:flex;align-items:center;gap:14px;padding:20px 6px;text-decoration:none;color:inherit;text-align:left!important}
+.theme-name{flex:1;font-size:19px;font-weight:600;text-align:left!important}
+.theme-count{font-size:13px;color:#8a7a5f}
+.theme-item a::after{content:"›";font-size:22px;color:#b08d57}
 @media (min-width:701px){.column-list .column-card-thumb{width:132px!important;height:99px!important;flex-basis:132px!important}.column-list .column-card-title{font-size:18px!important}}
 </style>
 </body>
