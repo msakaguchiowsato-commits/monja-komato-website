@@ -215,5 +215,24 @@ gtag('event', 'reservation_click', params);
 });
 })();
 </script>
-</body>
+<style id="column-list-v2">
+.column-list{display:block!important;max-width:720px;margin:0 auto}
+.column-list .column-card{background:none!important;border:none!important;border-bottom:1px solid #e3d9c8!important;border-radius:0!important;box-shadow:none!important;margin:0!important;padding:0!important}
+.column-list .column-card:first-child{border-top:1px solid #e3d9c8!important}
+.column-list .column-card-link{display:flex!important;flex-direction:row!important;align-items:center!important;gap:16px!important;padding:14px 6px!important;text-align:left!important}
+.column-list .column-card-thumb{width:104px!important;height:78px!important;flex:0 0 104px!important;object-fit:cover!important;border-radius:8px!important;margin:0!important}
+.column-list .column-card-body{flex:1!important;min-width:0!important;padding:0!important;text-align:left!important}
+.column-list .column-card-title{text-align:left!important;font-size:16px!important;line-height:1.55!important;margin:0!important}
+.column-list .column-card-link::after{content:"›";font-size:22px;color:#b08d57;flex:0 0 auto;padding-right:4px}
+.column-next{max-width:720px;margin:28px auto 0;text-align:center}
+.column-next a{display:inline-block;padding:14px 44px;border:1px solid #b08d57;border-radius:999px;color:#7a5c2e;font-size:16px;text-decoration:none;background:#fff}
+.theme-list{max-width:720px;margin:0 auto}
+.theme-item{border-bottom:1px solid #e3d9c8}
+.theme-item:first-child{border-top:1px solid #e3d9c8}
+.theme-item a{display:flex;align-items:center;gap:14px;padding:20px 6px;text-decoration:none;color:inherit;text-align:left!important}
+.theme-name{flex:1;font-size:19px;font-weight:600;text-align:left!important}
+.theme-count{font-size:13px;color:#8a7a5f}
+.theme-item a::after{content:"›";font-size:22px;color:#b08d57}
+@media (min-width:701px){.column-list .column-card-thumb{width:132px!important;height:99px!important;flex-basis:132px!important}.column-list .column-card-title{font-size:18px!important}}
+</style></body>
 </html>
